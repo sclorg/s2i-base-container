@@ -80,9 +80,9 @@ $ cd s2i-base-container
 $ make build VERSIONS=base TARGET=rhel10
 ```
 
-*  **CentOS Stream 9 base image**
+*  **CentOS Stream 10 base image**
 
-This image is available on DockerHub. To download it run:
+This image is available on Quay. To download it run:
 
 ```console
 podman pull quay.io/sclorg/s2i-base-c10s
@@ -106,5 +106,5 @@ Dockerfile and other sources are available on https://github.com/sclorg/s2i-base
 In that repository you also can find another variants of S2I base Dockerfiles.
 The Dockerfile for RHEL8 is called Dockerfile.rhel8, the Dockerfile for RHEL9 is called Dockerfile.rhel9,
 the Dockerfile for RHEL10 is called Dockerfile.rhel10,
-the Dockerfile for CentOS Stream 9 is called Dockerfile.c10s, the Dockerfile for CentOS Stream 10 is called Dockerfile.c10s,
+the Dockerfile for CentOS Stream 9 is called Dockerfile.c9s, the Dockerfile for CentOS Stream 10 is called Dockerfile.c10s,
 and the Dockerfile for Fedora is Dockerfile.fedora.
