@@ -26,6 +26,9 @@ DISTGEN_MULTI_RULES:
     dest: Dockerfile.f44
 
   - src: src/Dockerfile
+    dest: Dockerfile.f45
+
+  - src: src/Dockerfile
     dest: Dockerfile.rhel8
 
   - src: src/Dockerfile
@@ -65,5 +68,5 @@ SYMLINK_RULES:
   - src: ../common/shared-scripts/core
     dest: root
 
-  - src: Dockerfile.f44
+  - src: Dockerfile.f45
     dest: Dockerfile.fedora
