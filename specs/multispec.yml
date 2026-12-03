@@ -65,6 +65,15 @@ specs:
       suffix: "f{{ spec.number }}"
       prod: "fedora{{ spec.number }}"
       nodejs_ver: 24
+    fedora45:
+      number: "45"
+      distros:
+        - fedora-45-x86_64
+      core_image: quay.io/fedora/fedora:{{ spec.number }}
+      base_image: quay.io/fedora/s2i-core:{{ spec.number }}
+      suffix: "f{{ spec.number }}"
+      prod: "fedora{{ spec.number }}"
+      nodejs_ver: 26
     rhel8:
       number: "8"
       distros:
@@ -134,6 +143,7 @@ matrix:
         - fedora-42-x86_64
         - fedora-43-x86_64
         - fedora-44-x86_64
+        - fedora-45-x86_64
     - version: "base"
       distros:
         - rhel-8-x86_64
@@ -148,3 +158,4 @@ matrix:
         - fedora-42-x86_64
         - fedora-43-x86_64
         - fedora-44-x86_64
+        - fedora-45-x86_64
