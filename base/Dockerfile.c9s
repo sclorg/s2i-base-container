@@ -51,6 +51,5 @@ RUN \
   which \
   zlib-devel" && \
   dnf install -y --setopt=tsflags=nodocs $INSTALL_PKGS && \
-  NODE_COMMAND=node && \
-  $NODE_COMMAND -v | grep -qe "^v$NODEJS_VER\." && echo "Found VERSION $NODEJS_VER" && \
+  node -v | grep -qe "^v$NODEJS_VER\." && echo "Found VERSION $NODEJS_VER" && \
   dnf -y clean all --enablerepo='*'
