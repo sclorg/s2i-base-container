@@ -114,12 +114,12 @@ RUN \
 {% endif %}
   dnf install -y --setopt=tsflags=nodocs $INSTALL_PKGS && \
 {% if spec.name == "base" %}
-{% if spec.prod in ["rhel8", "rhel9", "c9s" ] or "fedora" in spec.prod %}
-  NODE_COMMAND=node && \
-{% else %}
-  NODE_COMMAND=node-{{ spec.nodejs_ver }} && \
+{% if spec.prod in ["rhel10", "c10s" ] %}
+  ln -s /usr/bin/node-$NODEJS_VER /usr/bin/node && \
+  ln -s /usr/bin/npm-$NODEJS_VER /usr/bin/npm && \
+  ln -s /usr/bin/npx-$NODEJS_VER /usr/bin/npx && \
 {% endif %}
-  $NODE_COMMAND -v | grep -qe "^v$NODEJS_VER\." && echo "Found VERSION $NODEJS_VER" && \
+  node -v | grep -qe "^v$NODEJS_VER\." && echo "Found VERSION $NODEJS_VER" && \
 {% endif %}
   dnf -y clean all --enablerepo='*'
 {% if spec.name == "core" %}
